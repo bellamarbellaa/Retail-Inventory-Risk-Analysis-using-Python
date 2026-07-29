@@ -1,5 +1,5 @@
 ## Overview
-This project uses Python libraries, including **Pandas**, **Matplotlib**, and **Seaborn**, to explore how retailers can prioritize inventory replenishment when sales data is unavailable. Using a real-world ASOS e-commerce dataset from Kaggle containing over **15,000 products**, the analysis examines stock availability, pricing, brands, and product categories to identify inventory shortages that may have the greatest business impact.
+This project uses Python libraries, including **Pandas**, **Matplotlib**, and **Seaborn**, to explore how retailers can prioritize inventory replenishment when sales data is unavailable. Using a real-world ASOS e-commerce dataset containing over 15,000, the analysis examines stock availability, pricing, brands, and product categories to identify inventory shortages that may have the greatest business impact.
 
 To support decision-making without access to sales data, this project introduces an estimated business metric called **Potential Revenue at Risk (PRR)**. Rather than measuring actual revenue loss, PRR estimates the potential financial impact of stock shortages by combining product pricing with stock availability. This provides a practical framework for prioritizing inventory replenishment based on estimated business value.
 
